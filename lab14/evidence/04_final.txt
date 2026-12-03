@@ -1,0 +1,13 @@
+test_deposit (test_solution.BankTests.test_deposit) ... ok
+test_full_balance (test_solution.BankTests.test_full_balance) ... ok
+test_insufficient (test_solution.BankTests.test_insufficient) ... ok
+test_invalid_amount (test_solution.BankTests.test_invalid_amount) ... ok
+test_limit (test_solution.BankTests.test_limit) ... ok
+test_limit_boundary (test_solution.BankTests.test_limit_boundary) ... ok
+test_minimum (test_solution.BankTests.test_minimum) ... ok
+test_withdraw (test_solution.BankTests.test_withdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK

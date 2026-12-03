@@ -1,0 +1,38 @@
+test_deposit (test_solution.BankTests.test_deposit) ... ok
+test_full_balance (test_solution.BankTests.test_full_balance) ... FAIL
+test_insufficient (test_solution.BankTests.test_insufficient) ... ok
+test_invalid_amount (test_solution.BankTests.test_invalid_amount) ... ok
+test_minimum (test_solution.BankTests.test_minimum) ... FAIL
+test_withdraw (test_solution.BankTests.test_withdraw) ... FAIL
+
+======================================================================
+FAIL: test_full_balance (test_solution.BankTests.test_full_balance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/lab14/test_solution.py", line 20, in test_full_balance
+    self.assertEqual(self.account.balance, 0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 40000 != 0
+
+======================================================================
+FAIL: test_minimum (test_solution.BankTests.test_minimum)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/lab14/test_solution.py", line 24, in test_minimum
+    self.assertEqual(self.account.balance, 19999)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 20001 != 19999
+
+======================================================================
+FAIL: test_withdraw (test_solution.BankTests.test_withdraw)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/lab14/test_solution.py", line 16, in test_withdraw
+    self.assertEqual(self.account.balance, 15000)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 25000 != 15000
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+FAILED (failures=3)

@@ -1,0 +1,22 @@
+test_deposit (test_solution.BankTests.test_deposit) ... ok
+test_full_balance (test_solution.BankTests.test_full_balance) ... ok
+test_insufficient (test_solution.BankTests.test_insufficient) ... ok
+test_invalid_amount (test_solution.BankTests.test_invalid_amount) ... ok
+test_limit (test_solution.BankTests.test_limit) ... FAIL
+test_limit_boundary (test_solution.BankTests.test_limit_boundary) ... ok
+test_minimum (test_solution.BankTests.test_minimum) ... ok
+test_withdraw (test_solution.BankTests.test_withdraw) ... ok
+
+======================================================================
+FAIL: test_limit (test_solution.BankTests.test_limit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/lab14/test_solution.py", line 41, in test_limit
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+FAILED (failures=1)

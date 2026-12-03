@@ -1,0 +1,15 @@
+> /mnt/data/lab14/evidence/debug_demo.py(1)<module>()
+-> from solution_before import BankAccount
+(Pdb) Breakpoint 1 at /mnt/data/lab14/evidence/solution_before.py:17
+(Pdb) > /mnt/data/lab14/evidence/solution_before.py(17)withdraw()
+-> self.balance += amount
+(Pdb) 20000
+(Pdb) 5000
+(Pdb) --Return--
+> /mnt/data/lab14/evidence/solution_before.py(17)withdraw()->None
+-> self.balance += amount
+(Pdb) 25000
+(Pdb) The program finished and will be restarted
+> /mnt/data/lab14/evidence/debug_demo.py(1)<module>()
+-> from solution_before import BankAccount
+(Pdb) 
